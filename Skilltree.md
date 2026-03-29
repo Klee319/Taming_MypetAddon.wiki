@@ -42,6 +42,8 @@
 | **ThunderStrike** (サンダーストライク) | 帯電クリーパー固有: 雷の力、爆発的バーストダメージ、電撃反射 |
 | **IllusionMaster** (イリュージョンマスター) | イリュージョナー固有: 幻術、魔法障壁、範囲攻撃 |
 | **SiegeBreaker** (シージブレイカー) | ラヴェジャー、アイアンゴーレム固有: 攻城兵器、地震踏みつけ(Stomp 100%)、不屈の体力、突進ノックバック |
+| **MerchantWise** (マーチャントワイズ) | 村人固有: 商人の知恵、交易ボーナス、サポート特化 |
+| **WanderingMerchant** (ワンダリングマーチャント) | 行商人固有: 放浪商人の才覚、希少品発見、サポート・ユーティリティ |
 
 ---
 
@@ -130,7 +132,7 @@
 | SiegeBreaker | 55 |
 | Tank | 20 |
 | Combat | 15 |
-| PvP | 10 |
+| Ride | 10 |
 
 **アイアンゴーレム (IRON_GOLEM) の場合:**
 
@@ -140,6 +142,25 @@
 | Tank | 25 |
 | Combat | 20 |
 | Support | 15 |
+| UndeadMight | 15 |
+
+**村人 (VILLAGER) の場合:**
+
+| スキルツリー | 重み |
+|-------------|------|
+| MerchantWise | 55 |
+| Support | 20 |
+| Farm | 15 |
+| Utility | 10 |
+
+**行商人 (WANDERING_TRADER) の場合:**
+
+| スキルツリー | 重み |
+|-------------|------|
+| WanderingMerchant | 55 |
+| MerchantWise | 20 |
+| Support | 15 |
+| Utility | 10 |
 
 ---
 
